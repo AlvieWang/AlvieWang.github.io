@@ -143,6 +143,7 @@ code { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 0.88em;
 .theme-toggle:hover {
   border-color: var(--accent); color: var(--accent);
 }
+.theme-toggle svg { display: block; }
 
 .mobile-menu-btn {
   display: none; background: none; border: none;
